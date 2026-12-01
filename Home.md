@@ -1,3 +1,4 @@
+This is the wiki of [tajshaik24/DiaTweaks](https://github.com/tajshaik24/DiaTweaks), a fork of JaceThings/DiaTweaks. It adds the **Horizontal Tabs** and **Privacy** tweaks below, and a few fixes: see [how this fork differs](Differences-from-the-Original). The original's pages are copied in every day.
 
 Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings → Patches**, or with the [`diatweaks` command](https://github.com/JaceThings/DiaTweaks/blob/main/README.md#the-diatweaks-command).
 
@@ -63,6 +64,14 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTabGroupBackground.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Group-Background">Hide Group Background</a></td><td>Removes the grey behind open tab groups without a colour</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideVerticalTabGlow.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Vertical-Tab-Glow">Hide Vertical Tab Glow</a></td><td>Removes the selected sidebar tab's glow and gives its border one color</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideRecentTabsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Recent-Tabs-Button">Hide Recent Tabs Button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
+</table>
+
+## Horizontal Tabs
+
+<table>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/tajshaik24/DiaTweaks/icons/hidePinnedTabsInTabBar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Pinned-Tabs">Hide Pinned Tabs</a></td><td>Takes pinned tabs out of the tab bar when tabs are at the top</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/tajshaik24/DiaTweaks/icons/hideProfileName.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Profile-Name">Hide Profile Name</a></td><td>Shows only the profile dots beside the window buttons, without the name</td></tr>
 </table>
 
 ## Profiles
@@ -194,6 +203,13 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/splitClientHello.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Split-TLS-ClientHello">Split TLS ClientHello</a>&nbsp;&nbsp;<sub>Experimental</sub></td><td>Sends each secure connection's first message in two pieces, to try to get past networks that block sites by name</td></tr>
+</table>
+
+## Privacy
+
+<table>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/tajshaik24/DiaTweaks/icons/uBlockOrigin.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="uBlock-Origin">uBlock Origin</a></td><td>Blocks ads and trackers with the full uBlock Origin, which Dia’s Chromium no longer allows</td></tr>
 </table>
 
 ## Adding a tweak

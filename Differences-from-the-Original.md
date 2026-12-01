@@ -1,0 +1,40 @@
+This wiki belongs to [tajshaik24/DiaTweaks](https://github.com/tajshaik24/DiaTweaks), a fork of [JaceThings/DiaTweaks](https://github.com/JaceThings/DiaTweaks). The fork takes in every change from the original each day and adds the things below on top. Everything else on this wiki is the original's, copied here every day so there's one place to look.
+
+## Tweaks only in the fork
+
+| Tweak | Section | What it does |
+|---|---|---|
+| [uBlock Origin](uBlock-Origin) | Privacy | Runs the full uBlock Origin, with Chromium's Manifest V2 check reopened in memory, and keeps it up to date |
+| [Hide Pinned Tabs](Hide-Pinned-Tabs) | Horizontal Tabs | Takes pinned tabs out of the tab bar when tabs are at the top |
+| [Hide Profile Name](Hide-Profile-Name) | Horizontal Tabs | Shows only the profile dots beside the window buttons, without the name |
+
+With either Horizontal Tabs tweak on, the box beside the window buttons goes once it has neither pinned tabs nor a name to show, and your tabs move up beside the window buttons.
+
+## Fixes only in the fork
+
+- **Google Meet calls don't reload.** With [Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar) on, **⌘T** during a call used to switch back to the call behind the bar and move its page by hand, which could reload the call. Now the bar stays on its own new tab, cancelling goes back to the call, and **⌘L** goes to Dia's own address bar.
+- **One command bar per window.** A second command bar can't pile up on the first, and Dia no longer crashes reaching for one that's gone.
+- **Dia doesn't crash building its menus.** Dia sometimes quit seconds after launch with "Item to be inserted into menu already is in another menu". The fork takes such an item out of its old menu first.
+- **Dia 1.58's new tab logo** stays hidden with [Hide New Tab Logo](Hide-New-Tab-Logo).
+- **The Debug menu** goes last in the menu bar, after Help.
+- **Quitting is a real quit.** Dia quits without the usual notice, so an update waiting to install on quit never did, and safe mode counted any quit in the first three minutes as a crash. The fork runs that work as Dia exits.
+- **`diatweaks update-dia`** looks for a newer Dia even when a DiaTweaks rebuild is waiting, instead of needing a relaunch and a second run.
+- **Source builds say what they are.** Software Update shows a build from source as, for example, `v1.2.0.4 (source build)` instead of "Development build".
+
+## Updates and releases
+
+- **Updates come from the fork.** DiaTweaks' Software Update and `diatweaks update` install [the fork's releases](https://github.com/tajshaik24/DiaTweaks/releases), not the original's.
+- **Release names** add one number to the original's: `v1.2.0.2` is the fork's second release built on the original's 1.2.0.
+- **A daily job** merges the original's new changes, pins the newest uBlock Origin, builds and tests everything, and publishes a release when anything changed. When a merge conflicts or a test fails, Claude tries to fix it on the build machine first; if it can't, nothing ships and an issue named "Upstream sync needs a hand" is opened.
+- **This wiki** is updated by the same job: the original's pages are merged in each day, next to the fork's own.
+
+## For people building it
+
+- **`make test` uses its own Dia.** It runs in a separate, sandboxed copy of Dia with its own data and settings, so testing never touches your Dia, your tabs or your DiaTweaks settings.
+- **Both tab layouts.** Every test runs with tabs in the sidebar and with tabs at the top, each with Dia's Auto-Hide Tabs off and on.
+- **Faster CI.** Compiled objects are cached between runs with ccache, and the Rust command's build folder with [cargo-gc](https://github.com/leostera/cargo-gc), which keeps it near the size of a clean build.
+- **`make check`** also fails on conflict markers left by a merge and on shell scripts that don't parse.
+
+## Moving between them
+
+The fork reads and writes the same settings as the original, so you can switch either way and keep your tweaks. Install the fork with its [install steps](https://github.com/tajshaik24/DiaTweaks#install); install the original from [its README](https://github.com/JaceThings/DiaTweaks#install). Settings for the fork's own tweaks are ignored by the original.

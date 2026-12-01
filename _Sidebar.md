@@ -1,5 +1,7 @@
 [All tweaks](Home)
 
+[How this fork differs](Differences-from-the-Original)
+
 - **Page**
   - [Save Page As](Save-Page-As)
   - [Edge-to-Edge Web Pages](Edge-to-Edge-Web-Pages)
@@ -44,6 +46,9 @@
   - [Hide Group Background](Hide-Group-Background)
   - [Hide Vertical Tab Glow](Hide-Vertical-Tab-Glow)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
+- **Horizontal Tabs**
+  - [Hide Pinned Tabs](Hide-Pinned-Tabs)
+  - [Hide Profile Name](Hide-Profile-Name)
 - **Profiles**
   - [Profile Emoji](Profile-Emoji)
     - [Only on Current Profile](Only-on-Current-Profile)
@@ -127,6 +132,8 @@
     - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
+- **Privacy**
+  - [uBlock Origin](uBlock-Origin)
 - **Help**
   - [Troubleshooting](Troubleshooting)
 - **Making tweaks**
