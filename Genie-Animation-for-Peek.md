@@ -34,7 +34,7 @@ With **Reduce Motion** on in **System Settings → Accessibility → Display**, 
 
 ## Works with
 
-[AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Preload Peek on Hover](Preload-Peek-on-Hover) and [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs) build on the same built-in Peek. The Genie plays as usual with any of them on, and Preload Peek on Hover usually has the page ready as the card lands.
+[AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Preload Peek on Hover](Preload-Peek-on-Hover), [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs), [Hide URL Bar in Peek](Hide-URL-Bar-in-Peek), [Drag Links to Peek](Drag-Links-to-Peek) and [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) build on the same built-in Peek. The Genie plays as usual with any of them on: Drag Links to Peek warps the card out of the link you dragged from, and Preload Peek on Hover usually has the page ready as the card lands.
 
 ## FAQ
 

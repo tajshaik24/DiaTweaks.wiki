@@ -127,9 +127,10 @@
   - [AI Side Chat in Peek](AI-Side-Chat-in-Peek)
   - [Preload Peek on Hover](Preload-Peek-on-Hover)
   - [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs)
+  - [Hide URL Bar in Peek](Hide-URL-Bar-in-Peek)
+  - [Drag Links to Peek](Drag-Links-to-Peek)
+  - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
   - [Peek on Shift-Click](Peek-on-Shift-Click)
-    - [Drag Links to Peek](Drag-Links-to-Peek)
-    - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
 - **Privacy**

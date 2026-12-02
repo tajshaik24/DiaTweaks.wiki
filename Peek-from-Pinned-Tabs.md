@@ -1,6 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek, and this option with it, is deprecated and turned off in 1.2 so Dia's native Peek takes over. Future Peek tweaks will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
-
-With [Peek on Shift-Click](Peek-on-Shift-Click) on, a link that leaves a pinned tab's site opens in Peek, like Arc, instead of in a new tab. Links on the same site still open in the pinned tab.
+Opens a link that leaves a pinned tab's site in Dia's built-in Peek, like Arc, instead of in a new tab. Links on the same site still open in the pinned tab.
 
 ![Peek from Pinned Tabs, off and on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-peekPinnedLinks.png)
 
@@ -12,21 +10,32 @@ Use it for pinned mail, chat or feed tabs where you often follow links out. Turn
 
 ## Turn it on
 
-Turn on [Peek on Shift-Click](Peek-on-Shift-Click) in **Dia → Settings → Patches → Links**, click **Peek on Shift-Click** to open its page, and under **Options** use the **Peek from Pinned Tabs** switch. It's on by default once Peek is on. Or run:
+It's off by default. Open **Dia → Settings → Patches**, find **Links**, and switch on **Peek from Pinned Tabs**. Or run:
 
 ```sh
 diatweaks enable peekPinnedLinks
 ```
 
-## Needs
+It works alongside Dia's own setting: in **Dia → Settings → Tabs**, turn on **Open Peek when clicking links with Shift held**. On an older version of Dia without its built-in Peek, Settings reads **Unavailable on this Dia version** unless [Peek on Shift-Click](Peek-on-Shift-Click) is on.
 
-[Peek on Shift-Click](Peek-on-Shift-Click). Settings greys out this switch until that's on, and `diatweaks enable peekPinnedLinks` offers to turn it on too.
+## Works with
+
+[Genie Animation for Peek](Genie-Animation-for-Peek), [AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs) and [Hide URL Bar in Peek](Hide-URL-Bar-in-Peek) all apply to Peeks opened from pinned tabs.
+
+[Peek on Shift-Click](Peek-on-Shift-Click). If you switch DiaTweaks' deprecated Peek back on, links leaving a pinned tab open in DiaTweaks' card instead.
 
 ## FAQ
 
 <details>
+<summary><strong>Doesn't Dia already have an option for links to other sites?</strong></summary>
+
+Dia's **Open Peek for links to other sites** in **Dia → Settings → Tabs** only covers Favorites and Chat tabs. This tweak covers pinned tabs in the sidebar or tab bar.
+
+</details>
+
+<details>
 <summary><strong>How do I keep the page?</strong></summary>
 
-Press **⌘O** or click the expand button beside the card, as with any Peek.
+Press **⌘O** or click the expand button, as with any Peek.
 
 </details>

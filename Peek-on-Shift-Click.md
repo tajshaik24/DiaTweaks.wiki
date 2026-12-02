@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and turned off for everyone in 1.2 so Dia's native Peek works out of the box. DiaTweaks won't keep maintaining a separate Peek from scratch: tweaks such as [Genie Animation for Peek](Genie-Animation-for-Peek), [AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Preload Peek on Hover](Preload-Peek-on-Hover) and [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs) build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and turned off for everyone in 1.2 so Dia's native Peek works out of the box. DiaTweaks won't keep maintaining a separate Peek from scratch: tweaks such as [Genie Animation for Peek](Genie-Animation-for-Peek), [AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Preload Peek on Hover](Preload-Peek-on-Hover), [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs), [Hide URL Bar in Peek](Hide-URL-Bar-in-Peek), [Drag Links to Peek](Drag-Links-to-Peek) and [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
 
 Shift-click a link to preview it in a card over the page. The card grows out of the link you clicked, and shrinks back into it when you close it.
 
@@ -42,10 +42,7 @@ On the same page, under **Options**:
 | **Darken the page behind** | How dark the page behind the card gets | 45% |
 | **Speed** | How fast the card opens and closes, from 25% to 300% | 90% |
 
-Also under **Options**:
-
-- [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) opens links that leave a pinned tab's site in Peek instead of a new tab.
-- [Drag Links to Peek](Drag-Links-to-Peek) shows a small card above a link you drag; drop the link on it to open it in Peek.
+[Drag Links to Peek](Drag-Links-to-Peek) and [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) are now standalone tweaks under **Links** for Dia's built-in Peek, and still open DiaTweaks' card while **Peek on Shift-Click** is on.
 
 ## FAQ
 

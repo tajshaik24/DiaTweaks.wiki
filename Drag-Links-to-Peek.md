@@ -1,6 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek, and this option with it, is deprecated and turned off in 1.2 so Dia's native Peek takes over. Future Peek tweaks will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
-
-With [Peek on Shift-Click](Peek-on-Shift-Click) on, start dragging a link and a small card appears just above it. Drop the link on the card to open it in Peek, no Shift needed, so you can peek with one hand. The card looks and moves like the ones Dia shows when you drag a tab into the page to split it: it grows and turns blue as the link comes near, and leans toward the pointer.
+Start dragging a link and a small card appears just above it. Drop the link on the card to open it in Dia's built-in Peek, no Shift needed, so you can peek with one hand. The card looks and moves like the ones Dia shows when you drag a tab into the page to split it: it grows and turns blue as the link comes near, and leans toward the pointer.
 
 ![Drag Links to Peek](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-peekDragLinks.webp)
 
@@ -12,15 +10,19 @@ Use it if you already drag links around, for example to the sidebar. It only rea
 
 ## Turn it on
 
-Turn on [Peek on Shift-Click](Peek-on-Shift-Click) in **Dia → Settings → Patches → Links**, click **Peek on Shift-Click** to open its page, and under **Options** turn on **Drag Links to Peek**. Or run:
+It's off by default. Open **Dia → Settings → Patches**, find **Links**, and switch on **Drag Links to Peek**. Or run:
 
 ```sh
 diatweaks enable peekDragLinks
 ```
 
-## Needs
+It works alongside Dia's own setting: in **Dia → Settings → Tabs**, turn on **Open Peek when clicking links with Shift held**. On an older version of Dia without its built-in Peek, Settings reads **Unavailable on this Dia version** unless [Peek on Shift-Click](Peek-on-Shift-Click) is on.
 
-[Peek on Shift-Click](Peek-on-Shift-Click). Settings greys out this switch until that's on, and `diatweaks enable peekDragLinks` offers to turn it on too.
+## Works with
+
+[Genie Animation for Peek](Genie-Animation-for-Peek). The Peek card warps out of the link you dragged from and back into it when you close.
+
+[Peek on Shift-Click](Peek-on-Shift-Click). If you switch DiaTweaks' deprecated Peek back on, dropping a link on the card opens DiaTweaks' card instead.
 
 ## FAQ
 
