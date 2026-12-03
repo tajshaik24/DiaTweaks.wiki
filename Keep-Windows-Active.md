@@ -1,5 +1,5 @@
 
-Keeps a Dia window's deep shadow, sidebar color and window buttons after you click into another app, so screenshots and recordings look the same whatever has focus. It's experimental.
+Keeps a Dia window's deep shadow, sidebar color and window buttons after you click into another app, so screenshots and recordings look the same whatever has focus.
 
 | Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
@@ -13,7 +13,7 @@ Use it when you capture Dia and want it to look the same whatever has focus. Ski
 
 ## Turn it on
 
-It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Keep Windows Active**. Or run:
+Open **Dia → Settings → Patches** and switch on **Keep Windows Active**. Or run:
 
 ```sh
 diatweaks enable keepWindowsActive
@@ -21,4 +21,4 @@ diatweaks enable keepWindowsActive
 
 ## Good to know
 
-This tweak is experimental. Every Dia window looks focused while it's on, so the look no longer tells you which one gets your typing, and focus rings can show in windows you aren't typing in. Settings and other small panels aren't affected.
+Every Dia window looks focused while it's on, so the look no longer tells you which one gets your typing, and focus rings can show in windows you aren't typing in. Settings and other small panels aren't affected.

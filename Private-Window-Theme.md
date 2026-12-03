@@ -8,7 +8,7 @@ Private windows still look private. The **Incognito** label stays in the sidebar
 
 ## Turn it on
 
-It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Private Window Theme**. Or run:
+Open **Dia → Settings → Patches** and switch on **Private Window Theme**. Or run:
 
 ```sh
 diatweaks enable privateWindowTheme

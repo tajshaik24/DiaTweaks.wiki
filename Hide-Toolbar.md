@@ -1,5 +1,5 @@
 
-Hides the bar above the page with the address, navigation buttons and extensions, and moves the page up into its place. It's experimental.
+Hides the bar above the page with the address, navigation buttons and extensions, and moves the page up into its place.
 
 ![Hide Toolbar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideToolbar.webp)
 
@@ -9,11 +9,11 @@ The toolbar takes a strip of height from every page, and you may rarely use it i
 
 - If you want the most page possible, or a focused, Arc-like window, hide it.
 - Pair it with the options below so the toolbar comes back when you need the address.
-- It's experimental, so skip it if you click the toolbar's buttons all day.
+- Skip it if you click the toolbar's buttons all day.
 
 ## Turn it on
 
-It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
 
 ```sh
 diatweaks enable hideToolbar

@@ -1,4 +1,4 @@
-Deletes a profile from the sidebar's right-click menu, so you don't have to open Settings to do it. It's experimental and off by default.
+Deletes a profile from the sidebar's right-click menu, so you don't have to open Settings to do it.
 
 ## Why use it
 
@@ -8,7 +8,7 @@ It runs Dia's own delete, so a profile goes the way it would from Settings. Dia 
 
 ## Turn it on
 
-It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Delete Profile from Sidebar**. Or run:
+Open **Dia → Settings → Patches** and switch on **Delete Profile from Sidebar**. Or run:
 
 ```sh
 diatweaks enable deleteProfileMenu

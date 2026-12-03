@@ -1,4 +1,4 @@
-Opens [Little Dia](Little-Dia) where and how big you last left it, instead of centred at the same size each time. It's experimental.
+Opens [Little Dia](Little-Dia) where and how big you last left it, instead of centred at the same size each time.
 
 ## Why use it
 
@@ -6,7 +6,7 @@ If you move or resize the small window as soon as it opens, this does it once. S
 
 ## Turn it on
 
-It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Remember Size and Position**. Or run:
+Open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Remember Size and Position**. Or run:
 
 ```sh
 diatweaks enable littleDiaRemember

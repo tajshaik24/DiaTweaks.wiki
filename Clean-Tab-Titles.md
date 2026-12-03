@@ -1,4 +1,4 @@
-Shows a tab's own title when it starts with invisible Unicode characters that make Dia show the domain instead. It's experimental and off by default. It has been tried on Dia 1.58.0 (build 91177), with tabs in the sidebar and with tabs at the top. If something looks wrong, please say so on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues).
+Shows a tab's own title when it starts with invisible Unicode characters that make Dia show the domain instead.
 
 ## Why use it
 
@@ -6,7 +6,7 @@ Some sites, such as Feishu and Lark documents, start their page title with invis
 
 ## Turn it on
 
-It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Clean Tab Titles**. Or run:
+Open **Dia → Settings → Patches** and switch on **Clean Tab Titles**. Or run:
 
 ```sh
 diatweaks enable tabTitles
