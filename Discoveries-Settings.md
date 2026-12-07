@@ -60,7 +60,7 @@ Nothing owns the page's controller, so the **Installed** group keeps it alive wi
 
 ### Making Patches open quickly
 
-The Patches pane lists 62 rows: 59 tweaks and 3 folders, out of 107 tweaks and options in 13 sections. The other 48 are options and folder members, built only when you open their page. Building the pane and laying it out took about 370 ms. What cost most:
+The Patches pane lists 69 rows: 66 tweaks and 3 folders, out of 112 tweaks and options in 13 sections. The other 46 are options and folder members, built only when you open their page. Building the pane and laying it out took about 370 ms. What cost most:
 
 - `-[NSSwitch intrinsicContentSize]`, about a quarter of layout. Every switch here is the same small one, so cache it.
 - `NSBox` separators. A one-point view with `separatorColor`, its `alignmentRectInsets` set to (0.5, 0, -0.5, 0), draws the same line in the same place.

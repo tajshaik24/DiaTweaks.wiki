@@ -21,7 +21,7 @@ diatweaks enable dragWindowFromPage
 <details>
 <summary><strong>Which parts of a page can I drag?</strong></summary>
 
-Anywhere in the top 56 points of the page where the pointer is a plain arrow. Links and buttons show a hand and text shows an I-beam, so those stay clickable and selectable as usual.
+Anywhere in the top 56 points of the page where the pointer is a plain arrow. Links and buttons show a hand and text shows an I-beam, so those stay clickable and selectable as usual. Pages open inside Peek are left alone.
 
 </details>
 

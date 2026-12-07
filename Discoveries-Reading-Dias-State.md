@@ -28,6 +28,10 @@ They're stored as `$__lazy_storage_$_name`, for example the profile dot `$__lazy
 
 `-safeSwiftValueForKey:` exists only on `NSObject`s. A tab selection, with its `allSelectedTabIDs` and `primarySelectedTabID`, can be a pure Swift class rooted at `_TtCs12_SwiftObject`, and it doesn't answer. Swift's `Mirror` reads its stored properties by label instead. The same reflection unwraps an ID box through its `rawValue`, an optional or a one-field wrapper, and walks a set, a collection or a dictionary by its children.
 
+### Value-type state inside `stateSubject`
+
+Dia 1.59 and 1.60 moved several properties off view controllers and into value-type `State` structs inside `viewModel.stateSubject`'s `currentValue` (or onto sub-controllers, like `TabContentController`'s `currentlyRenderedLiveItem` moving to `liveItemController.liveItem`). Where `currentValue` is an inline Swift struct ivar on a generic subject class, its field offsets live in the struct metadata's field descriptor pointed to from the subject class metadata; validate every metadata and descriptor read with `vm_read_overwrite`, `malloc_size` and `class_getInstanceSize` before dereferencing, and cache the resolved offsets on the subject class.
+
 ### Counting a Swift collection
 
 A Swift `Dictionary` or `Array` that doesn't bridge keeps its element count 16 bytes into its storage. The storage pointer is in the property's slot, and the empty singleton has 0 there, so an empty collection reads as 0 rather than as a split. Check the count is sane before trusting it.

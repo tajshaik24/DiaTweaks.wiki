@@ -2,7 +2,7 @@ Writes your Morning Brief in the language you pick, whatever language your messa
 
 ## Why use it
 
-Dia's instructions for the Morning Brief are written in English, and in Dia 1.58.0 they say nothing about which language to write in. So the brief can come out in English even when your messages and documents aren't.
+Dia's instructions for the Morning Brief are written in English and say nothing about which language to write in. So the brief can come out in English even when your messages and documents aren't.
 
 Turn it on if you want to read your brief in another language. Skip it if English is fine.
 
@@ -26,7 +26,7 @@ The menu shows each language by its own name: English, 日本語, 简体中文, 
 
 ## What it changes
 
-When DiaTweaks builds the patched Dia, it adds a short **Output language** note to the end of the Morning Brief's instructions inside the app. The note holds the language's name, taken from the list above, and fixed wording. It tells Dia to write everything you read in that language, including titles, labels and the text on its buttons, even where its examples or the sources it reads are in another one. It tells Dia to keep field names, URLs and date formats as they are, and to keep names of people, companies, products, channels and files as they are written in the source.
+When DiaTweaks builds the patched Dia, it adds a short **Output language** note to the end of the Morning Brief's prompts inside the app (`morning-brief`, `brief-stories` and `brief-stories-preview`), and clears Dia's bundled prompt list (`prompt-bundle-configuration.json`) so Dia reads those files. The note holds the language's name, taken from the list above, and fixed wording. It tells Dia to write everything you read in that language, including titles, labels and the text on its buttons, even where its examples or the sources it reads are in another one. It tells Dia to keep field names, URLs and date formats as they are, and to keep names of people, companies, products, channels and files as they are written in the source.
 
 Nothing else in Dia's instructions changes, and the original Dia that DiaTweaks keeps stays as it was.
 
@@ -46,14 +46,14 @@ The instructions are part of the app, and the app is signed. A new language mean
 <details>
 <summary><strong>What happens when I turn it off?</strong></summary>
 
-Dia asks to relaunch, and its own instructions come back.
+Dia asks to relaunch, and its own prompts and bundle list come back.
 
 </details>
 
 <details>
 <summary><strong>My brief is still in English</strong></summary>
 
-It hasn't been confirmed that every account's brief follows the setting. The tweak only changes the Morning Brief instructions inside the app, so if Dia uses other instructions for your account, the language note doesn't reach the brief.
+It hasn't been confirmed that every account's brief follows the setting. The tweak only changes the Morning Brief prompts inside the app, so if Dia uses server-side instructions for your account, the language note doesn't reach the brief.
 
 First check that the brief was written after the relaunch, since a brief Dia already wrote doesn't change, and that the menu shows the language you want. If the next brief is still in English, please report it on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues) with your Dia version. Turning the tweak off puts Dia's own instructions back.
 

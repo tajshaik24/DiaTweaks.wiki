@@ -28,6 +28,8 @@ They're started with `posix_spawn`. Interposing it lets a tweak start a differen
 
 A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` per page (more than one for a split), and each one's `viewModel.delegate` is a `TabContentController` with the tab's `contentID` and `webContentURL`. It doesn't lead to the page itself, an `ArcWebContents`, and none of the page's own IDs match the tab's `contentID`. What does match is the pane the page is shown in: the page's `nativeView` sits inside a `ContentPane.ContentPaneView`, and that view's `contentPaneID` is the key of `contentViews`. Collect pages from `-[ArcWebContents setVisibility:]`, which every page gets, note each one's pane then, and look a tab's page up by that ID. Match by URL only as a last resort, and only when one tab has that address.
 
+In Dia 1.60+, a single-pane `TabContentController` can omit `webContentURL`. Read `attributesController.active.url` on the pane's `TabContentView` first and fall back to the tab's entry in `appleScriptTabs`, and for a pinned tile check `contentID` and `contentPaneID` on the `TabContentController` when the `contentControllers` key doesn't carry the UUID.
+
 ### Unloading a page
 
 `-[ArcWebContents discard]` asks Chromium to drop the page. The answer comes to the page's delegate, `ADK.WebContentChromium`, as `-webContents:finalizeDiscardRequest:` with a `BOOL`. Chromium says no for a page playing audio or one on screen. `-visibility` is 0 hidden, 1 occluded or 2 visible.
@@ -74,6 +76,8 @@ Dia 1.59 has a Peek of its own, in the `TabPresentation` module. Each tab's `Tab
 
 Older Peek code is still in the binary: a `Dialog.PeekWebViewController`, and a `legacyPeekHost` and `isPresentingLegacyPeek` on `PlatformWindowViewController`. Future Peek tweaks will build on the new classes instead of keeping a card of their own, so `Patches/Peek`, DiaTweaks' own card, is deprecated and turned off in 1.2.
 
+In Dia 1.61, `PeekHostView` moves `transitionView`, `cardView`, `contentContainerView` and `transitionSourceImageView` into `$__lazy_storage_$_*` ivars and renames `expanded` to `isExpanded`. A Peek opened without a source snapshot leaves `transitionSourceImageView` nil until needed, so host checks shouldn't require it.
+
 ### Turning Dia's Peek on
 
 Two Tabs settings do it, both saved in Dia's global key-value store: `shiftClickOpensPeek`, "Open Peek when clicking links with Shift held", and `linksOpenInPeekByDefault`, "Open Peek for links to other sites". Dia's analytics have `PeekOpenedEvent`, `PeekExpandedEvent` and `PeekClosedEvent`, with a `PeekOpenSource` and a `PeekExpansionDestination`, and the names `peekShiftClick` and `peekAutomatic` sit among those of the other Tabs toggles, such as `colorMatching` and `autoCleanTabs`. The settings pane shows its Peek section only while `showPeekSettings` is set. TabPresentation has `PeekLinkRequest` and `PeekLinkDestination` types for the links, and `WindowBrowserContextController` keeps `pendingPeekRequests`.
@@ -116,4 +120,4 @@ A relaunch Dia starts itself repeats the flags it ran with. The flags added last
 
 ### The Morning Brief's language
 
-The Morning Brief's instructions are a prompt file in the app, `Contents/Resources/agent-server-resources/dist/prompts/skills/morning-brief/SKILL.md`, and in Dia 1.58 and 1.59 it names no language to write in. `diapatch` takes any `## Output language: ` section off the end of it when it builds the patched Dia, and adds a new one with the chosen language and fixed wording that overrides the language of the examples and sources. It's the prompt's text that changes, not the Mach-O. The dylib reads that heading back from the same file to see which language the installed Dia writes in, so the two copies of the heading have to match.
+The Morning Brief's instructions live in `Contents/Resources/agent-server-resources/dist/prompts/skills/morning-brief/SKILL.md`, and Dia 1.61 adds `brief-stories/SKILL.md`, `brief-stories-preview/SKILL.md` and `dist/prompt-bundle-configuration.json`. None of those prompts names a language to write in. When `diapatch` builds the patched Dia, it strips any trailing `## Output language: ` section from each present brief skill file, appends a new one with the chosen language and fixed wording that overrides the language of the examples and sources, and writes `[]` to `prompt-bundle-configuration.json` (keeping the original at `.diapatch-orig` to put back when the tweak is off) so the bundled list doesn't shadow the edited files on disk. It's the prompt files that change, not the Mach-O, and the dylib checks all present files against that heading to see which language the installed Dia writes in.

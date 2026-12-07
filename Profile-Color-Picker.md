@@ -20,7 +20,7 @@ Open **Dia → Settings → Patches** and switch on **Profile Color Picker**. Or
 diatweaks enable profileColorPicker
 ```
 
-Then open **Dia → Settings → Profiles**, choose a profile, and pick a color or type a hex code in the **Custom Color** row under the theme swatches. Click the **×** button (or choose any built-in swatch) to return to Dia's preset.
+Then open **Dia → Settings → Profiles**, choose a profile, click the **+** swatch at the end of the theme row, and pick a color from the color wheel or type a hex code in the popover. Click the **×** button in the popover (or choose any built-in swatch) to return to Dia's preset.
 
 ## Works with
 

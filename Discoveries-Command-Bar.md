@@ -58,6 +58,10 @@ Each space is a profile with its own list of tabs: `appleScriptTabs` on the wind
 
 Each space also has its own sidebar page, and a swipe shows two at once. The stand-in Hide New Tab Until Opened draws, the New Tab button as selected, belongs only to the page that lists the hidden tab, so it's drawn only where a row of that list has the tab's ID. The answer is cached per list, as it's asked for every row on every frame of a swipe.
 
+### Starting a chat from the bar
+
+In Dia 1.60+, starting a chat from the new tab page's bar leaves the tab's `URL` empty instead of navigating it. The handoff shows up on `CommandBarController` as a changed `supertabSessionID`, or on its delegate `NewTabPageController` as a changed `pendingCliaCommandBarResult`, `isTornDown` turning true, or `viewModel.cliaOnboardingViewModel` appearing, and clicks can land on buttons inside `BoostCommandBar.ResponseCommandGroupView` as well as the suggestions table and toolbar Go button. Snapshot the two 16-byte IDs when the overlay opens so a submitted chat dismisses the overlay and focuses the chat tab instead of closing it as cancelled.
+
 ## ⌘L's bar
 
 ### It's the same panel
@@ -85,6 +89,8 @@ The field is an `ARCUI.TextViewWithPlaceholder`. Dia sets "Ask anything…" from
 ### Hiding a suggestion
 
 The list is an `NSTableView` in `BoostCommandBar.SuggestionsView`, fed by a diffable data source. Asking it for a row's view while it updates throws and crashes Dia, so look at rows after `-endUpdates` and `-reloadData`. The chat row is the one with an `NSImageView` labelled "chat". `-hideRowsAtIndexes:withAnimation:` hides it with nothing left behind, but the list keeps its height for every row, so a gap stays at the bottom. Dia keeps its own idea of the selected suggestion, so landing on a hidden row has to move on with `moveUp:` or `moveDown:` on the field.
+
+Dia 1.60+ rotates the private `P33_` class name of the suggestions `NSTableView` across builds and phrases tool-connection onboarding rows in their em-dash subtitles instead of fixed titles. Hooking `NSTableView` reloads gated on `BoostCommandBar.SuggestionsView` as `delegate` keeps row-collapse bookkeeping working when the private subclass name changes.
 
 ### Chat's menu items
 

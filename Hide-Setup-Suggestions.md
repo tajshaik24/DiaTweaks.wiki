@@ -21,6 +21,7 @@ diatweaks enable hideSetupSuggestions
 - **Import from another browser**
 - **Import passwords**
 - **Sign in to Google Calendar**
+- Setup rows asking to connect your tools or Slack for Chat and the Morning Brief, unlock meeting reminders, stay logged in to your sites, or bring over your passwords and history
 
 ## FAQ
 

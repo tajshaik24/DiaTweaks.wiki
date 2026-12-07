@@ -38,7 +38,7 @@ Wrapping the layout's `-prepareLayout`, `-layoutAttributesForItemAtIndexPath:`, 
 
 ### Drops follow Dia's own layout
 
-Dia works out where a dragged tab lands from its own row positions, so with rows moved, wrap the `TabList.TabListView` dragging methods and hand Dia an `NSProxy` of the drag with the pointer moved back. Dia pins a tab dropped above the middle of the first tab after the line.
+Dia works out where a dragged tab lands from its own row positions, so with rows moved, wrap the `TabList.TabListView` dragging methods and hand Dia an `NSProxy` of the drag with the pointer moved back. Dia's `ArcDraggingInfo` asks `draggingDestinationWindow` right before `draggingLocation` when converting screen coordinates, so the proxy answers that pair with the real pointer and gives the shifted location otherwise, and afterwards only shifts `ArcDraggingWindow` subviews whose frame Dia actually moved during the callback so reordered rows don't shake. Dia pins a tab dropped above the middle of the first tab after the line.
 
 ### Measuring the Pinned line from Dia's own rows
 
@@ -50,7 +50,7 @@ The pill that scrolls to the active tab, that scroll and the New Tab footer read
 
 ### Profile colors
 
-Profile Color Picker keeps its colors in DiaTweaks' own settings, as `profileColors`, a dictionary from a profile's `spaceID` to a `#RRGGBB` string. Dia's own profile pane, `Preferences.DiaProfileDetailPreferencePaneViewController`, builds a `SettingsFormGroupView` with a `ColorPalette.ThemePickerView`, and the tweak adds a separator and a row of its own after the picker: a color well, a hex field and a clear button. Clicking one of Dia's swatches (`-themeClicked:`) clears the custom color, except on the selected swatch showing its edit icon, which opens Dia's dial instead.
+Profile Color Picker keeps its colors in DiaTweaks' own settings, as `profileColors`, a dictionary from a profile's `spaceID` to a `#RRGGBB` string. Dia's own profile pane, `Preferences.DiaProfileDetailPreferencePaneViewController`, builds a `SettingsFormGroupView` with a `ColorPalette.ThemePickerView`, and the tweak adds a custom swatch circle at the end of the picker's stack that opens a popover with a color-wheel button, a `#RRGGBB` field and a clear button. While a custom color is set or the popover is open, it clears `isSelected` on Dia's `ThemeOptionButton` swatches; when restoring Dia's preset ring, it derives the enum tag offset from the runtime span of `ThemeOptionButton`'s `theme` ivar (8 bytes before the next ivar, since Dia 1.61 changed the struct's size). Clicking one of Dia's swatches (`-themeClicked:`) clears the custom color.
 
 The window's tint is a gradient layer inside `WindowBackgroundOverlayTintView`'s `ARCUI.GradientView`. The tweak swaps that layer's `colors` for two shades of the hex, the top one lightened toward white, at an alpha that follows the tint's intensity, and keeps Dia's colors to put back. The intensity is a `Double` 0x18 bytes past the start of the tint view's `tint` ivar. Where Dia has the gradient at zero alpha, as for its Neutral color, the tweak raises that too. A window's profile comes from the selected item of its `SpaceSwitcherView`, from the page indicator dot's `focusedSpaceID` with tabs at the top, or from the window controller's `committedFocusedSpaceID` and `initialFocusedSpaceID`. Private windows are left alone.
 
