@@ -11,6 +11,10 @@ This wiki belongs to [tajshaik24/DiaTweaks](https://github.com/tajshaik24/DiaTwe
 
 With either Horizontal Tabs tweak on, the box beside the window buttons goes once it has neither pinned tabs nor a name to show, and your tabs move up beside the window buttons.
 
+## App icon
+
+- **Ardia** is a choice under Dia in [App Icon](App-Icon): [Ardia](https://github.com/ardia-browser/ardia)'s painted hills and sun, with its own dark and tinted versions. Used under the Apache License 2.0.
+
 ## Fixes only in the fork
 
 - **Google Meet calls don't reload.** With [Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar) on, **⌘T** during a call used to switch back to the call behind the bar and move its page by hand, which could reload the call. Now the bar stays on its own new tab, cancelling goes back to the call, and **⌘L** goes to Dia's own address bar.
@@ -20,6 +24,7 @@ With either Horizontal Tabs tweak on, the box beside the window buttons goes onc
 - **Window buttons line up in full screen.** With tabs auto-hidden in full screen, [Compact Sidebar Header](Compact-Sidebar-Header) and [Hide Toolbar](Hide-Toolbar) now line the window buttons up with the toolbar instead of leaving them a few points low.
 - **The command bar stays centred on its window.** With the command bar placed like Spotlight, it centres on the part of the window that's on screen, in full screen and in a small window off to one side.
 - **[Hide Sidebar Button](Hide-Sidebar-Button) leaves no gap.** The back button moves up beside the window buttons, and in the auto-hidden sidebar the profile icon does too.
+- **"Apple could not verify 'DiaPatches.dylib' is free of malware."** A Mac that installed DiaTweaks from a browser download could block it. Installing, updating and `diapatch repair` now clear macOS's download mark from DiaTweaks' files and the patched Dia, and put back a DiaPatches.dylib that the alert's Move to Bin button took. `diapatch status` says when the mark is there.
 - **The Debug menu** goes last in the menu bar, after Help.
 - **Quitting is a real quit.** Dia quits without the usual notice, so an update waiting to install on quit never did, and safe mode counted any quit in the first three minutes as a crash. The fork runs that work as Dia exits.
 - **`diatweaks update-dia`** looks for a newer Dia even when a DiaTweaks rebuild is waiting, instead of needing a relaunch and a second run.
