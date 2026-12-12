@@ -109,6 +109,7 @@
   - [Skip Account](Skip-Account)
   - [Launch Flags](Launch-Flags)
   - [Dock Click Shows Existing Window](Dock-Click-Shows-Existing-Window)
+  - [Let Command-Line Tools Control Dia](Let-Command-Line-Tools-Control-Dia)
 - **Passwords**
   - Password Managers
     - [Allow 1Password](Allow-1Password)

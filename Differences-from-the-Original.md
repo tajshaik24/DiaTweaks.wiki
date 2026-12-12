@@ -8,8 +8,14 @@ This wiki belongs to [tajshaik24/DiaTweaks](https://github.com/tajshaik24/DiaTwe
 | [Hide Pinned Tabs](Hide-Pinned-Tabs) | Horizontal Tabs | Takes pinned tabs out of the tab bar when tabs are at the top |
 | [Hide Profile Name](Hide-Profile-Name) | Horizontal Tabs | Shows only the profile dots beside the window buttons, without the name |
 | [Dark Mode for Websites](Dark-Mode-for-Websites) | Page | Draws light websites dark with Chromium's own dark mode for pages, whatever Dia's appearance. Takes a relaunch |
+| [Let Command-Line Tools Control Dia](Let-Command-Line-Tools-Control-Dia) | App | Lets scripts and coding agents list, open, read and run JavaScript in your tabs with `diatweaks browser`. Takes a relaunch |
 
 With either Horizontal Tabs tweak on, the box beside the window buttons goes once it has neither pinned tabs nor a name to show, and your tabs move up beside the window buttons.
+
+## Updates
+
+- **An update window like other Mac apps'.** Check for Updates shows the release notes for every version since yours, a download bar, and an option to install updates automatically. While Dia is closed for the install, a small window shows each step. The menu item says when an update is available, downloading or ready.
+- **Checking yourself always asks again.** Check for Updates, Check Now and `diatweaks update` find a release published a minute ago, instead of reusing the last 5 minutes' answer.
 
 ## App icon
 

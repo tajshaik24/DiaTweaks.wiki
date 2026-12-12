@@ -166,6 +166,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/skipAccount.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Skip-Account">Skip Account</a>&nbsp;&nbsp;<sub>Experimental</sub></td><td>Opens Dia without signing in, as long as it has never signed in</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/launchFlags.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Launch-Flags">Launch Flags</a></td><td>Passes extra Chromium startup flags whenever Dia opens</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/dockClickWindow.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Dock-Click-Shows-Existing-Window">Dock Click Shows Existing Window</a></td><td>A Dock click goes to the window Dia already has on another Desktop</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/tajshaik24/DiaTweaks/icons/commandLineControl.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Let-Command-Line-Tools-Control-Dia">Let Command-Line Tools Control Dia</a></td><td>Lets scripts and coding agents read and control your tabs from the terminal</td></tr>
 </table>
 
 ## Passwords
