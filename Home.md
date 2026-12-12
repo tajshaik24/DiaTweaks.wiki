@@ -17,6 +17,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/fullScreenOnly.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Only-in-Full-Screen">Only in Full Screen</a></td><td>Goes edge-to-edge only while the window is in full screen</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/squareSidebarCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Square-Corners-Next-to-Sidebar">Square Corners Next to Sidebar</a></td><td>Pages meet the sidebar with straight edges</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/mouseBackForward.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Mouse-Back-and-Forward-Buttons">Mouse Back and Forward Buttons</a></td><td>Your mouse's side buttons go back and forward, even when they send swipes</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/tajshaik24/DiaTweaks/icons/darkModeForWebsites.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Dark-Mode-for-Websites">Dark Mode for Websites</a></td><td>Draws light websites dark, whatever Dia’s appearance</td></tr>
 </table>
 
 ## Toolbar

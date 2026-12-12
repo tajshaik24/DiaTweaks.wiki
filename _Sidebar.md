@@ -8,6 +8,7 @@
     - [Only in Full Screen](Only-in-Full-Screen)
     - [Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar)
   - [Mouse Back and Forward Buttons](Mouse-Back-and-Forward-Buttons)
+  - [Dark Mode for Websites](Dark-Mode-for-Websites)
 - **Toolbar**
   - [Extensions Shortcut](Extensions-Shortcut)
   - [Always Show Address Field](Always-Show-Address-Field)

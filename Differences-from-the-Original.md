@@ -7,6 +7,7 @@ This wiki belongs to [tajshaik24/DiaTweaks](https://github.com/tajshaik24/DiaTwe
 | [uBlock Origin](uBlock-Origin) | Privacy | Runs the full uBlock Origin, with Chromium's Manifest V2 check reopened in memory, and keeps it up to date |
 | [Hide Pinned Tabs](Hide-Pinned-Tabs) | Horizontal Tabs | Takes pinned tabs out of the tab bar when tabs are at the top |
 | [Hide Profile Name](Hide-Profile-Name) | Horizontal Tabs | Shows only the profile dots beside the window buttons, without the name |
+| [Dark Mode for Websites](Dark-Mode-for-Websites) | Page | Draws light websites dark with Chromium's own dark mode for pages, whatever Dia's appearance. Takes a relaunch |
 
 With either Horizontal Tabs tweak on, the box beside the window buttons goes once it has neither pinned tabs nor a name to show, and your tabs move up beside the window buttons.
 
@@ -16,6 +17,9 @@ With either Horizontal Tabs tweak on, the box beside the window buttons goes onc
 - **One command bar per window.** A second command bar can't pile up on the first, and Dia no longer crashes reaching for one that's gone.
 - **Dia doesn't crash building its menus.** Dia sometimes quit seconds after launch with "Item to be inserted into menu already is in another menu". The fork takes such an item out of its old menu first.
 - **Dia 1.58's new tab logo** stays hidden with [Hide New Tab Logo](Hide-New-Tab-Logo).
+- **Window buttons line up in full screen.** With tabs auto-hidden in full screen, [Compact Sidebar Header](Compact-Sidebar-Header) and [Hide Toolbar](Hide-Toolbar) now line the window buttons up with the toolbar instead of leaving them a few points low.
+- **The command bar stays centred on its window.** With the command bar placed like Spotlight, it centres on the part of the window that's on screen, in full screen and in a small window off to one side.
+- **[Hide Sidebar Button](Hide-Sidebar-Button) leaves no gap.** The back button moves up beside the window buttons, and in the auto-hidden sidebar the profile icon does too.
 - **The Debug menu** goes last in the menu bar, after Help.
 - **Quitting is a real quit.** Dia quits without the usual notice, so an update waiting to install on quit never did, and safe mode counted any quit in the first three minutes as a crash. The fork runs that work as Dia exits.
 - **`diatweaks update-dia`** looks for a newer Dia even when a DiaTweaks rebuild is waiting, instead of needing a relaunch and a second run.
