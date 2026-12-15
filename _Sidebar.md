@@ -45,7 +45,6 @@
   - [Open Sidebar Instantly](Open-Sidebar-Instantly)
   - [Show Repo on Pull Requests](Show-Repo-on-Pull-Requests)
   - [Hide Group Background](Hide-Group-Background)
-  - [Hide Vertical Tab Glow](Hide-Vertical-Tab-Glow)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
 - **Horizontal Tabs**
   - [Hide Pinned Tabs](Hide-Pinned-Tabs)
@@ -102,6 +101,7 @@
   - [Keep Windows Active](Keep-Windows-Active)
   - [Zoom on Double-Click](Zoom-on-Double-Click)
   - [Drag Window from Page](Drag-Window-from-Page)
+  - [Window Controls in Sidebar](Window-Controls-in-Sidebar)
   - [Hide Window Controls](Hide-Window-Controls)
 - **App**
   - [App Icon](App-Icon)
@@ -128,11 +128,9 @@
   - [Genie Animation for Peek](Genie-Animation-for-Peek)
   - [AI Side Chat in Peek](AI-Side-Chat-in-Peek)
   - [Preload Peek on Hover](Preload-Peek-on-Hover)
-  - [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs)
   - [Hide URL Bar in Peek](Hide-URL-Bar-in-Peek)
   - [Drag Links to Peek](Drag-Links-to-Peek)
   - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
-  - [Peek on Shift-Click](Peek-on-Shift-Click)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
 - **Privacy**
