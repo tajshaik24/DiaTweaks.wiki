@@ -116,6 +116,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarShadow.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Shadow-Behind-Bar">Shadow Behind Bar</a></td><td>Adds a shadow behind the command bar, like Arc</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarDarken.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Darken-Page-Behind">Darken Page Behind</a></td><td>Darkens the page behind the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSetupSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Setup-Suggestions">Hide Setup Suggestions</a></td><td>Hides setup rows like “Upgrade Chat” in the command bar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideCommandBarChat.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-in-Command-Bar">Hide Chat in Command Bar</a></td><td>Hides the chat controls and chat suggestions in the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideHistorySuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-History-Suggestions">Hide History Suggestions</a></td><td>Leaves visited pages out of address and command bar suggestions</td></tr>
 </table>
 
@@ -155,6 +156,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/dragWindowFromPage.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Drag-Window-from-Page">Drag Window from Page</a></td><td>Moves the window when you drag an empty spot at the top of a page</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowControlsInSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Window-Controls-in-Sidebar">Window Controls in Sidebar</a></td><td>Keeps the close, minimize and zoom buttons in the sidebar when it's hidden, instead of in the toolbar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTrafficLights.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Window-Controls">Hide Window Controls</a></td><td>Hides the close, minimize and zoom buttons</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/keepFullScreenPreview.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Keep-Full-Screen-Preview">Keep Full Screen Preview</a></td><td>Keeps Dia's full screen preview visible in Mission Control</td></tr>
 </table>
 
 ## App

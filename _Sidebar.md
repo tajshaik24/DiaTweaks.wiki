@@ -78,6 +78,7 @@
     - [Shadow Behind Bar](Shadow-Behind-Bar)
     - [Darken Page Behind](Darken-Page-Behind)
   - [Hide Setup Suggestions](Hide-Setup-Suggestions)
+  - [Hide Chat in Command Bar](Hide-Chat-in-Command-Bar)
   - [Hide History Suggestions](Hide-History-Suggestions)
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
@@ -103,6 +104,7 @@
   - [Drag Window from Page](Drag-Window-from-Page)
   - [Window Controls in Sidebar](Window-Controls-in-Sidebar)
   - [Hide Window Controls](Hide-Window-Controls)
+  - [Keep Full Screen Preview](Keep-Full-Screen-Preview)
 - **App**
   - [App Icon](App-Icon)
   - [Local Tweaks](Local-Tweaks)
