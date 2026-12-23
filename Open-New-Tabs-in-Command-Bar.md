@@ -66,7 +66,7 @@ To go back to the defaults, set them to these:
 <details>
 <summary><strong>Why does a New Tab show in the sidebar while the bar is open?</strong></summary>
 
-The bar opens a real tab and waits there, so whatever you pick loads in it. Going back closes it. With [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened) on, the tab stays out of the list until you pick something, and **New Tab** shows as selected instead.
+With the New Tab shortcut it usually doesn't: the bar opens over your page and only makes a tab once you pick something. If you click **New Tab**, are in split view or have [Open New Tabs Next to Current](Open-New-Tabs-Next-to-Current) on, the bar opens a real tab and waits there, so whatever you pick loads in it. Going back closes it. With [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened) on, the tab stays out of the list until you pick something, and **New Tab** shows as selected instead.
 
 </details>
 
